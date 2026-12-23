@@ -25,6 +25,8 @@ On broadcast networks (like Ethernet segments with multiple routers), OSPF elect
 
 ## 🗺️ Network Topology
 
+![Network topology](images/topology.png)
+
 ```
    L0 10.1.1.1        L0 20.1.1.1        L0 30.1.1.1        L0 40.1.1.1
         │                   │                   │                   │
@@ -178,6 +180,54 @@ GigabitEthernet0/0 is up, line protocol is up
 - Cisco Packet Tracer
 - Cisco IOS (OSPF, Loopback Interfaces)
 - `show ip ospf interface`, `show ip ospf neighbor`, `ip ospf priority`
+
+---
+
+## 📸 Screenshots
+
+**R1 OSPF interface**
+
+![R1 OSPF interface](images/01-r1-ospf-interface.png)
+
+**R3 OSPF interface**
+
+![R3 OSPF interface](images/02-r3-ospf-interface.png)
+
+**R2 OSPF interface**
+
+![R2 OSPF interface](images/03-r2-ospf-interface.png)
+
+**R4 OSPF interface**
+
+![R4 OSPF interface](images/04-r4-ospf-interface.png)
+
+**R1 OSPF neighbor**
+
+![R1 OSPF neighbor](images/05-r1-ospf-neighbor.png)
+
+**R2 OSPF neighbor**
+
+![R2 OSPF neighbor](images/06-r2-ospf-neighbor.png)
+
+**R3 OSPF neighbor**
+
+![R3 OSPF neighbor](images/07-r3-ospf-neighbor.png)
+
+**R4 OSPF neighbor**
+
+![R4 OSPF neighbor](images/08-r4-ospf-neighbor.png)
+
+**R2 OSPF neighbor**
+
+![R2 OSPF neighbor](images/09-r2-ospf-neighbor.png)
+
+**R1 OSPF interface**
+
+![R1 OSPF interface](images/10-r1-ospf-interface.png)
+
+**R1 OSPF interface**
+
+![R1 OSPF interface](images/11-r1-ospf-interface.png)
 
 ---
 
